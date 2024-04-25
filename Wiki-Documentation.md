@@ -2,7 +2,8 @@
 ## George Cortes
 ## George Ermakov
 ## Juan Sanchez
-## Victor Ly
+## Victor Ly  
+Login and SignUp to Database, User authentication, HomePage design
 
 **ITEM 1.B Updated Design Document**
 
