@@ -32,3 +32,5 @@ User class, Login and SignUp to Database, User authentication, HomePage design
 
 ITEM 2: Code Documentation & commenting of code. (
 https://geocort.github.io/Group3Craftify/
+ITEM 5: Collaboration 
+https://youtu.be/hqmx6XXkEMo
