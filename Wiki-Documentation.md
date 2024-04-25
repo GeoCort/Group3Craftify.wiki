@@ -1,5 +1,8 @@
 **ITEM 1.A Team**
-
+## George Cortes
+## George Ermakov
+## Juan Sanchez
+## Victor Ly
 
 **ITEM 1.B Updated Design Document**
 
