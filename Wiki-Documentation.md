@@ -30,4 +30,5 @@ User class, Login and SignUp to Database, User authentication, HomePage design
 
 **Item 1.G System Level Testing**
 
-
+ITEM 2: Code Documentation & commenting of code. (
+https://geocort.github.io/Group3Craftify/
