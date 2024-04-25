@@ -14,6 +14,7 @@ User class, Login and SignUp to Database, User authentication, HomePage design
 
 **ITEM 1.D UML Hierarchy Diagram**
 
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/0dc3cca6-edb0-42c0-837f-da7bf737b7cb)
 
 
 **ITEM 1.E JUNIT Test Cases**
