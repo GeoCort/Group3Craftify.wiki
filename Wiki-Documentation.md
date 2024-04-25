@@ -17,6 +17,9 @@
 
 
 **ITEM 1.F GitHub Tracking**
+# Kanban Board over time
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/4de2ce03-48b8-480c-a8aa-097501afd524)
+![craftifyAlmostDone](https://github.com/GeoCort/Group3Craftify/assets/93002810/1ee21efb-d015-4d01-b4bb-d95027583190)
 
 
 
