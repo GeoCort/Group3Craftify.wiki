@@ -3,7 +3,7 @@
 ## George Ermakov
 ## Juan Sanchez
 ## Victor Ly  
-Login and SignUp to Database, User authentication, HomePage design  
+User class, Login and SignUp to Database, User authentication, HomePage design  
 
 **ITEM 1.B Updated Design Document**
 
