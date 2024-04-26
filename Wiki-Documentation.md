@@ -10,6 +10,8 @@ User class, Login and SignUp to Database, User authentication, HomePage design
 **ITEM 1.B Updated Design Document**
 
 **ITEM 1.C Completion Discussion**
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/2861a866-d573-4ec2-ab88-352975c67811)
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/4f5d836e-2ffc-40e6-8385-57f9aee4a756)
 
 **ITEM 1.D UML Hierarchy Diagram**
 
