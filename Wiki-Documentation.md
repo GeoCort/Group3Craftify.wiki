@@ -4,9 +4,6 @@
 ## Juan Sanchez
 Post class, Post Design, junit Post class creation
 
-**ITEM 1.E JUNIT Test Case**
-
-**ITEM 1.C: Completion Discussion**
 ## Victor Ly  
 User class, Login and SignUp to Database, User authentication, HomePage design  
 
