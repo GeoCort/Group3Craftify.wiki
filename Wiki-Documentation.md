@@ -25,6 +25,7 @@ User class, Login and SignUp to Database, User authentication, HomePage design
 
 **ITEM 1.E JUNIT Test Cases**
 
+![Junit_Post_Test](https://github.com/GeoCort/Group3Craftify/assets/73009308/a9eeef1f-3fc4-40a8-b754-8fe2addc44db)
 
 
 **ITEM 1.F GitHub Tracking**
