@@ -2,15 +2,17 @@
 ## George Cortes
 ## George Ermakov
 ## Juan Sanchez
+Post class, Post Design, junit Post class creation
+
+**ITEM 1.E JUNIT Test Case**
+
+**ITEM 1.C: Completion Discussion**
 ## Victor Ly  
 User class, Login and SignUp to Database, User authentication, HomePage design  
 
 **ITEM 1.B Updated Design Document**
 
-
 **ITEM 1.C Completion Discussion**
-
-
 
 **ITEM 1.D UML Hierarchy Diagram**
 
