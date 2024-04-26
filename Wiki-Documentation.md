@@ -1,6 +1,7 @@
 **ITEM 1.A Team**
 ## George Cortes
 ## George Ermakov
+Login & Sign up, theme standard, helper class, Shared with Victor firebase real time data for user, home activity
 ## Juan Sanchez
 Post class, Post Design, junit Post class creation
 
