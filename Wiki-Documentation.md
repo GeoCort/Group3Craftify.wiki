@@ -72,7 +72,7 @@ Post Tests
 
 ## Code Documentation
 ITEM 2: Code Documentation & commenting of code. (
-https://geocort.github.io/Group3Craftify/ 
+https://geocort.github.io/Group3Craftify/javadoc 
 ## ITEM 5 Collaboration
 https://youtu.be/hqmx6XXkEMo
 
