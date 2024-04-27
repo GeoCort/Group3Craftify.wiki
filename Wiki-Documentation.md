@@ -1,5 +1,6 @@
 **ITEM 1.A Team**
 ## George Cortes
+Recycler Views and storing/getting data from database. Add data activities.
 ## George Ermakov
 Login & Sign up, theme standard, helper class, Shared with Victor firebase real time data for user, home activity
 ## Juan Sanchez
@@ -56,6 +57,7 @@ Post Tests
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/95ee72c7-d59b-4ead-a9b5-7e97486303de)
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/19c5d718-8679-49b0-8fe5-26a9226a438c)
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/39470d97-3eb1-4d5a-ace1-0f6ee3651b45)
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/24eef02f-a74f-4cef-a689-0ac82e5a8f75)
 
 ITEM 2: Code Documentation & commenting of code. (
 https://geocort.github.io/Group3Craftify/
