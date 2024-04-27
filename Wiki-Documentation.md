@@ -48,6 +48,9 @@ Post Tests
 
 
 **Item 1.G System Level Testing**
+
+**App testing: **
+
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/af541146-49ba-4078-9c8f-c005ccfda029)
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/f8e9e1e4-714e-493d-9ee1-3fe4a77c22fd)
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/068f1069-cb24-4113-a570-e9532d5dbe79)
@@ -59,6 +62,16 @@ Post Tests
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/19c5d718-8679-49b0-8fe5-26a9226a438c)
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/39470d97-3eb1-4d5a-ace1-0f6ee3651b45)
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/24eef02f-a74f-4cef-a689-0ac82e5a8f75)
+
+**Database Testing:**
+
+  Before users: ![Before users](https://i.ibb.co/GR8csck/beforeusers.png)  
+
+  After users:  ![After users](https://i.ibb.co/VgPcpf5/afterusers.png)
+
+  Saving users:  ![Saving users](https://i.ibb.co/473BYp9/savingusers.png)
+
+
 
 ITEM 2: Code Documentation & commenting of code. (
 https://geocort.github.io/Group3Craftify/
