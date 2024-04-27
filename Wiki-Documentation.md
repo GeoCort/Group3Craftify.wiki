@@ -48,7 +48,7 @@ Post Tests
 
 
 **Item 1.G System Level Testing**
-
+## System Level Testing
 **App testing: **
 
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/af541146-49ba-4078-9c8f-c005ccfda029)
@@ -72,8 +72,9 @@ Post Tests
   Saving users:  ![Saving users](https://i.ibb.co/473BYp9/savingusers.png)
 
 
-
+## Code Documentation
 ITEM 2: Code Documentation & commenting of code. (
 https://geocort.github.io/Group3Craftify/
 ITEM 5: Collaboration 
+## Collaboration
 https://youtu.be/hqmx6XXkEMo
