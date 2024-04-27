@@ -41,7 +41,7 @@ Post Tests
 ![craftifyAlmostDone](https://github.com/GeoCort/Group3Craftify/assets/93002810/1ee21efb-d015-4d01-b4bb-d95027583190)
 ![Kanboard1](https://i.ibb.co/bXQBD2X/kanboard1.png)
 ![Kanboard2](https://i.ibb.co/s6Vtb5S/Kanboard2.png)
-![Kanboard3](https://i.ibb.co/dgvyxt2/Kanboard3.png)
+![Kanboard3](https://i.ibb.co/bJVnDFB/Kanboard3.png
 
 
 
