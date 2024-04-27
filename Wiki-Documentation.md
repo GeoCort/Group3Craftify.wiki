@@ -25,14 +25,19 @@ User class, Login and SignUp to Database, User authentication, HomePage design, 
 
 **ITEM 1.E JUNIT Test Cases**
 
+![SignUpTesting](https://ibb.co/9sn6ZRr)
+![SignUpTesting2](https://ibb.co/9v746xs)
+![LoginTesting](https://ibb.co/YbQQDxD)
+
+
 ![Junit_Post_Test](https://github.com/GeoCort/Group3Craftify/assets/73009308/a9eeef1f-3fc4-40a8-b754-8fe2addc44db)
+
 
 
 **ITEM 1.F GitHub Tracking**
 # Kanban Board over time
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/4de2ce03-48b8-480c-a8aa-097501afd524)
 ![craftifyAlmostDone](https://github.com/GeoCort/Group3Craftify/assets/93002810/1ee21efb-d015-4d01-b4bb-d95027583190)
-
 
 
 **Item 1.G System Level Testing**
