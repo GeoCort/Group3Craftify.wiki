@@ -6,7 +6,7 @@ Login & Sign up, theme standard, helper class, Shared with Victor firebase real 
 Post class, Post Design, junit Post class creation
 
 ## Victor Ly  
-User class, Login and SignUp to Database, User authentication, HomePage design, JUnit testing for sign in and login
+User class, Login and SignUp to Database, User authentication, HomePage design, JUnit testing for sign in and login  
 
 **ITEM 1.B Updated Design Document**
 
