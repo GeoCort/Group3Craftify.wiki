@@ -46,6 +46,16 @@ Post Tests
 
 
 **Item 1.G System Level Testing**
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/af541146-49ba-4078-9c8f-c005ccfda029)
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/f8e9e1e4-714e-493d-9ee1-3fe4a77c22fd)
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/068f1069-cb24-4113-a570-e9532d5dbe79)
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/9747b4d9-0ca9-48db-ad7e-4bb2ccb815c2)
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/ff4d9eb8-fa20-4c08-b506-4d260bc10b12)
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/e9e3751f-ace4-4167-ab37-ab99ac3cce2f)
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/a6c4f792-93c7-48ff-abf9-bdcf42f5f33e)
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/95ee72c7-d59b-4ead-a9b5-7e97486303de)
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/19c5d718-8679-49b0-8fe5-26a9226a438c)
+![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/39470d97-3eb1-4d5a-ace1-0f6ee3651b45)
 
 ITEM 2: Code Documentation & commenting of code. (
 https://geocort.github.io/Group3Craftify/
