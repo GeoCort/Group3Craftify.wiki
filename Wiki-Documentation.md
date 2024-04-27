@@ -76,3 +76,6 @@ https://geocort.github.io/Group3Craftify/
 ITEM 5: Collaboration 
 ## Collaboration
 https://youtu.be/hqmx6XXkEMo
+
+## Item 7 Demonstration
+[https://www.youtube.com/watch?v=i6bZegLyMIM](https://www.youtube.com/watch?v=i6bZegLyMIM)
