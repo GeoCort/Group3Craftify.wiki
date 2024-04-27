@@ -25,9 +25,9 @@ User class, Login and SignUp to Database, User authentication, HomePage design, 
 
 **ITEM 1.E JUNIT Test Cases**
 
-![SignUpTesting](https://ibb.co/9sn6ZRr)
-![SignUpTesting2](https://ibb.co/9v746xs)
-![LoginTesting](https://ibb.co/YbQQDxD)
+![SignUpTesting](https://i.ibb.co/vZ1pX2j/signtest.png
+![SignUpTesting2](https://i.ibb.co/j5SwmCg/signtest2.png)
+![LoginTesting](https://i.ibb.co/7bCCgqg/logintest.png)
 
 
 ![Junit_Post_Test](https://github.com/GeoCort/Group3Craftify/assets/73009308/a9eeef1f-3fc4-40a8-b754-8fe2addc44db)
