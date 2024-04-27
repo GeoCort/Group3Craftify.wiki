@@ -10,7 +10,8 @@ Post class, Post Design, junit Post class creation
 User class, Login and SignUp to Database, User authentication, HomePage design, JUnit testing for sign in and login  
 
 **ITEM 1.B Updated Design Document**
-
+## Updated Design Document
+## Completion Discussion
 **ITEM 1.C Completion Discussion**
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/2861a866-d573-4ec2-ab88-352975c67811)
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/6cfe218f-d75a-4a5a-a124-63da0f0e88b1)
@@ -21,10 +22,10 @@ User class, Login and SignUp to Database, User authentication, HomePage design, 
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/33f2e650-8d6a-4189-8ffe-36c5f76df33e)
 
 **ITEM 1.D UML Hierarchy Diagram**
-
+##  UML Hierarchy Diagram
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/0dc3cca6-edb0-42c0-837f-da7bf737b7cb)
 
-
+## JUNIT Test Cases
 **ITEM 1.E JUNIT Test Cases**
 
 SignIn and Login tests
