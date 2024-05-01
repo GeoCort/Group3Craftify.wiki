@@ -12,7 +12,14 @@ User class, Login and SignUp to Database, User authentication, HomePage design, 
 **ITEM 1.B Updated Design Document**
 ## Updated Design Document
 ## Completion Discussion
-**ITEM 1.C Completion Discussion**
+**ITEM 1.C Completion Discussion**  
+  
+We managed to finish the 'essentials' of the conceptual idea of a DIY wiki-based app including creating and storing users, and creating user-generated subcategories and associated posts within them. We did not get to implement the more ambitious ideas of a upvote and comment system, which would have increased user retention rates. Tasks were split evenly between members with collaboration:  
+ 
+Victor and George Ermakov worked together on the majority of the graphical interface and pulling user-associated data (UID, name, email)  
+
+Juan and George Cortes collaborated on the post and activities page
+
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/2861a866-d573-4ec2-ab88-352975c67811)
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/6cfe218f-d75a-4a5a-a124-63da0f0e88b1)
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/4f5d836e-2ffc-40e6-8385-57f9aee4a756)
