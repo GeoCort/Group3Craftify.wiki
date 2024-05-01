@@ -18,7 +18,9 @@ We managed to finish the 'essentials' of the conceptual idea of a DIY wiki-based
  
 Victor and George Ermakov worked together on the majority of the graphical interface and pulling user-associated data (UID, name, email)  
 
-Juan and George Cortes collaborated on the post and activities page
+Juan and George Cortes collaborated on the post and activities page  
+  
+Final Issues Board: ![IssueBoard](https://i.ibb.co/rtywbCd/finalkanboard.png)
 
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/2861a866-d573-4ec2-ab88-352975c67811)
 ![image](https://github.com/GeoCort/Group3Craftify/assets/93002810/6cfe218f-d75a-4a5a-a124-63da0f0e88b1)
